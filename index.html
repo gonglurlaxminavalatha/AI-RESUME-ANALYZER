@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <p class="subtitle">
+            Upload your resume and get ATS score,
+            skill analysis, and job role suggestions.
+        </p>
+
+        <input type="file"
+        id="resumeFile"
+        accept=".txt,.pdf">
+
+        <textarea
+        id="resumeText"
+        placeholder="Paste your resume here...">
+        </textarea>
+
+        <button onclick="analyzeResume()">
+            Analyze Resume
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
